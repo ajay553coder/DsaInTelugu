@@ -1,0 +1,12 @@
+.git
+target
+.settings
+.idea
+.vscode
+.classpath
+.project
+.factorypath
+local-secrets.properties
+.env
+.env.*
+*.log

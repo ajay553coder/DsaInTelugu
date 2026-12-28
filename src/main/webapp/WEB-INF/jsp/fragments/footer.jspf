@@ -1,0 +1,9 @@
+    <footer class="site-footer">
+        <div class="site-wrap footer-inner">
+            <a class="footer-brand" href="${pageContext.request.contextPath}/index">DsaInTelugu<span class="brand-dot">.</span></a>
+            <span>Data structures &amp; algorithms in Telugu</span>
+            <a href="#main">Back to top ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

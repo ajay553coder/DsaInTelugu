@@ -1,0 +1,33 @@
+<%@ page contentType="text/html;charset=UTF-8" %>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100a24">
+    <title>DsaInTelugu | ${requestScope.pageTitle}</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
+</head>
+<body data-context-path="${pageContext.request.contextPath}">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="site-wrap site-nav" aria-label="Main navigation">
+            <a class="brand" href="${pageContext.request.contextPath}/index">DSA<span>IN</span>TELUGU<span class="brand-dot">.</span></a>
+            <div class="nav-links">
+                <a href="${pageContext.request.contextPath}/index" aria-current="${requestScope.activePage == 'home' ? 'page' : 'false'}">Home</a>
+                <a href="${pageContext.request.contextPath}/index#library">Lessons</a>
+                <a href="${pageContext.request.contextPath}/about" aria-current="${requestScope.activePage == 'about' ? 'page' : 'false'}">About</a>
+                <a href="${pageContext.request.contextPath}/contact" aria-current="${requestScope.activePage == 'contact' ? 'page' : 'false'}">Contact</a>
+            </div>
+            <details class="site-menu">
+                <summary aria-label="Open navigation menu"><span></span><span></span></summary>
+                <div class="menu-panel">
+                    <a href="${pageContext.request.contextPath}/index">Home</a>
+                    <a href="${pageContext.request.contextPath}/index#library">Video library</a>
+                    <a href="${pageContext.request.contextPath}/index#topics">All topics</a>
+                    <a href="${pageContext.request.contextPath}/about">About</a>
+                    <a href="${pageContext.request.contextPath}/contact">Contact</a>
+                </div>
+            </details>
+        </nav>
+    </header>
